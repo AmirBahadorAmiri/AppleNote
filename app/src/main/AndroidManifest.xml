@@ -2,7 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
-        android:name=".AppManager"
+        android:name="ir.amirbahadoramiri.applenotebook.AppManager"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -13,7 +13,7 @@
         android:theme="@style/Theme.AppleNote">
 
         <activity
-            android:name=".views.activities.main.MainActivity"
+            android:name="ir.amirbahadoramiri.applenotebook.views.activities.main.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -22,9 +22,9 @@
             </intent-filter>
         </activity>
 
-        <activity android:name=".views.activities.about.AboutActivity" />
-        <activity android:name=".views.activities.settings.SettingsActivity" />
-        <activity android:name=".views.activities.note.NoteActivity" />
+        <activity android:name="ir.amirbahadoramiri.applenotebook.views.activities.about.AboutActivity" />
+        <activity android:name="ir.amirbahadoramiri.applenotebook.views.activities.settings.SettingsActivity" />
+        <activity android:name="ir.amirbahadoramiri.applenotebook.views.activities.note.NoteActivity" />
 
     </application>
 

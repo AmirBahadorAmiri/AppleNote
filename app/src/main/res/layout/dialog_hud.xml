@@ -10,7 +10,7 @@
     android:paddingStart="20dp"
     android:paddingEnd="20dp"
     android:paddingBottom="20dp">
-    <com.civitasv.ioslike.view.LoadingView
+    <ir.civitasv.ioslike.view.LoadingView
         android:id="@+id/progress_view"
         android:layout_width="50dp"
         android:layout_height="50dp"
@@ -22,7 +22,7 @@
         app:duration="1000"
         android:visibility="visible"
         app:frameCount="12" />
-    <com.civitasv.ioslike.view.ProgressView
+    <ir.civitasv.ioslike.view.ProgressView
         android:id="@+id/pie"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

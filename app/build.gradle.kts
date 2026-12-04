@@ -1,24 +1,19 @@
 plugins {
     alias(libs.plugins.android.application)
-    id("androidx.room")
 }
 
 android {
-    namespace = "com.amirbahadoramiri.applenotebook"
+    namespace = "ir.amirbahadoramiri.applenotebook"
     compileSdk {
-        version = release(36)
-    }
-
-    room {
-        schemaDirectory("$projectDir/schemas")
+        version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.amirbahadoramiri.applenotebook"
+        applicationId = "ir.amirbahadoramiri.applenotebook"
         minSdk = 26
-        targetSdk = 36
-        versionCode = 8
-        versionName = "1.2.2"
+        targetSdk = 37
+        versionCode = 9
+        versionName = "1.2.3"
         multiDexEnabled = true
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -49,13 +44,13 @@ dependencies {
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
 
-    implementation("io.reactivex.rxjava3:rxandroid:3.0.2")
-    implementation("io.reactivex.rxjava3:rxjava:3.1.12")
+    implementation(libs.rxandroid)
+    implementation(libs.rxjava)
 
-    implementation("androidx.room:room-runtime:2.8.4")
-    annotationProcessor("androidx.room:room-compiler:2.8.4")
-    implementation("androidx.room:room-rxjava3:2.8.4")
+    implementation(libs.room.runtime)
+    annotationProcessor(libs.room.compiler)
+    implementation(libs.room.rxjava3)
 
-    implementation("com.github.AmirBahadorAmiri:TelegramDialog:1.3.1")
+    implementation(libs.telegramdialog)
 
 }
