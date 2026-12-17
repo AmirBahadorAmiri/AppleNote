@@ -18,10 +18,6 @@
 آخرین نسخهٔ اپل‌نوت، ۱.۲.۳، از طریق فروشگاه مایکت توزیع می‌شود. بستهٔ نصب (app-release.apk) نیز در صفحهٔ GitHub Releases در دسترس است.
 
 <p align="center">
-  <a href="https://myket.ir/app/ir.amirbahadoramiri.applenotebook"><b>دانلود اپل‌نوت از مایکت</b></a>
-</p>
-
-<p align="center">
   <a href="https://github.com/AmirBahadorAmiri/AppleNote/releases"><b>دانلود فایل APK از GitHub Releases</b></a>
 </p>
 

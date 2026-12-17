@@ -18,10 +18,6 @@
 The latest version of AppleNote, 1.2.3, is distributed through the Myket store. The installation package (app-release.apk) is also available on the GitHub Releases page.
 
 <p align="center">
-  <a href="https://myket.ir/app/ir.amirbahadoramiri.applenotebook"><b>Download AppleNote from Myket</b></a>
-</p>
-
-<p align="center">
   <a href="https://github.com/AmirBahadorAmiri/AppleNote/releases"><b>Download the APK from GitHub Releases</b></a>
 </p>
 
